@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iqtiboslar Dunyosi | Kunlik Motivatsiya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>✨ Iqtiboslar Dunyosi</h1>
+        <div class="subtitle">Har bir yangi kun uchun motivatsiya</div>
+
+        <div class="quote-container" id="quoteContainer">
+            <div class="quote-text" id="quoteText">
+                Hayotda eng katta shon-sharaf hech qachon yiqilmaslikda emas, balki har yiqilganimizda qayta turishdadir.
+            </div>
+            <div class="quote-author" id="quoteAuthor">Nelson Mandela</div>
+            <div class="category-badge" id="quoteCategory">Motivatsion</div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-primary" onclick="getRandomQuote()">
+                <span>🎲</span> Tasodifiy iqtibos
+            </button>
+            <button class="btn btn-success" onclick="copyQuote()">
+                <span>📋</span> Nusxalash
+            </button>
+            <button class="btn btn-warning" onclick="shareQuote()">
+                <span>📤</span> Ulashish
+            </button>
+        </div>
+
+        <div class="category-filter">
+            <button class="category-btn active" onclick="filterByCategory('all')">Barchasi</button>
+            <button class="category-btn" onclick="filterByCategory('Motivatsion')">Motivatsion</button>
+            <button class="category-btn" onclick="filterByCategory('Hayot')">Hayot</button>
+            <button class="category-btn" onclick="filterByCategory('Muvaffaqiyat')">Muvaffaqiyat</button>
+            <button class="category-btn" onclick="filterByCategory('Donolik')">Donolik</button>
+        </div>
+
+        <div class="stats" id="stats">
+            Jami: 15 ta iqtibos
+        </div>
+    </div>
+
+    <div class="copy-notification" id="copyNotification">
+        ✅ Iqtibos nusxalandi!
+    </div>
+
+    <script>
+       
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
